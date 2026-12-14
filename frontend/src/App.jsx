@@ -29,7 +29,7 @@ useEffect(() => {
   try {
     setStatus("");
 
-    const response = await fetch("http://127.0.0.1:5000/review", {
+    const response = await fetch("https://codereview-ai-oahk.onrender.com", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
