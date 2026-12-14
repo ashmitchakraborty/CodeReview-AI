@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+
+# Environment files
+.env
+.env.*
+
+# Build files
+build/
+coverage/
+dist/
