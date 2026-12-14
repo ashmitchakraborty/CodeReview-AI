@@ -124,7 +124,7 @@ process.stdin.on("end", () => {
             input=code,
             text=True,
             capture_output=True,
-            cwd=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+            cwd=os.path.dirname(os.path.abspath(__file__))
         )
 
         if result.returncode != 0:
